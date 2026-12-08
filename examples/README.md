@@ -17,6 +17,7 @@ This directory contains typical application examples of the AIGNE Framework, cov
 - [@aigne/example-mcp-server: AIGNE CLI serve MCP service](./mcp-server/README.md)
 - [@aigne/example-mcp-blocklet: Integration with Blocklet platform](./mcp-blocklet/README.md)
 - [@aigne/example-mcp-github: Integration with GitHub](./mcp-github/README.md)
+- [@aigne/example-mcp-floo: Integration with Floo](./mcp-floo/README.md)
 - [@aigne/example-mcp-puppeteer: Web content extraction](./mcp-puppeteer/README.md)
 - [@aigne/example-mcp-sqlite: Smart database interaction](./mcp-sqlite/README.md)
 - [@aigne/example-workflow-code-execution: Code execution](./workflow-code-execution/README.md)
